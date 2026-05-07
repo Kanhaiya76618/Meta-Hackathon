@@ -1,0 +1,16 @@
+openenv-core
+fastapi
+uvicorn[standard]
+pydantic>=2.0
+pyyaml
+sqlalchemy
+aiosqlite
+numpy
+httpx
+gradio
+requests
+peft>=0.6.0
+transformers>=4.35.0
+accelerate>=0.24.0
+bitsandbytes>=0.41.0
+huggingface_hub>=0.20.0
